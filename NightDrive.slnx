@@ -1,0 +1,13 @@
+<Solution>
+  <Folder Name="/NightDrive.tests/">
+    <Project Path="NightDrive.tests/NightDrive.Tests.csproj" />
+  </Folder>
+  <Folder Name="/Shared/">
+    <Project Path="Shared/NightDrive.Common/NightDrive.Common.csproj" />
+    <Project Path="Shared/NightDrive.Core/NightDrive.Core.csproj" />
+    <Project Path="Shared/NightDrive.Domain/NightDrive.Domain.csproj" />
+    <Project Path="Shared/NightDrive.Infrastructure/NightDrive.Infrastructure.csproj" />
+  </Folder>
+  <Project Path="NightDrive.HQ/NightDrive.HQ.csproj" />
+  <Project Path="NightDrive.NightDriver/NightDrive.NightDriver.csproj" />
+</Solution>

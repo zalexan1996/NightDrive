@@ -1,0 +1,18 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "NightDriver",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/NightDrive.NightDriver/NightDrive.NightDriver.csproj"
+        },
+        {
+            "name": "NightDrive HQ",
+            "type": "dotnet",
+            "request": "launch",
+            "projectPath": "${workspaceFolder}/NightDrive.HQ/NightDrive.HQ.csproj"
+        },
+
+    ]
+}
