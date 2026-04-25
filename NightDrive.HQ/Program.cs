@@ -1,14 +1,28 @@
-using NightDrive.HQ.Services;
+using System.Diagnostics;
+using Microsoft.AspNetCore.Mvc;
+using NightDrive.Core;
+using NightDrive.Core.Device.Models;
 
 var builder = WebApplication.CreateBuilder(args);
 
 // Add services to the container.
-builder.Services.AddGrpc();
+// Learn more about configuring OpenAPI at https://aka.ms/aspnet/openapi
+builder.Services.AddOpenApi();
+builder.Services.AddCore();
 
 var app = builder.Build();
 
 // Configure the HTTP request pipeline.
-app.MapGrpcService<GreeterService>();
-app.MapGet("/", () => "Communication with gRPC endpoints must be made through a gRPC client. To learn how to create a client, visit: https://go.microsoft.com/fwlink/?linkid=2086909");
+if (app.Environment.IsDevelopment())
+{
+    app.MapOpenApi();
+}
+
+app.UseHttpsRedirection();
+
+app.MapPost("/packet", ([FromBody]ICollection<PacketModel> packets) =>
+{
+   Console.WriteLine($"Received {packets.Count} packets"); 
+}).WithName("SavePackets");
 
 app.Run();

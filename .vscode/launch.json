@@ -2,17 +2,21 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "NightDriver",
-            "type": "dotnet",
-            "request": "launch",
-            "projectPath": "${workspaceFolder}/NightDrive.NightDriver/NightDrive.NightDriver.csproj"
-        },
-        {
             "name": "NightDrive HQ",
             "type": "dotnet",
             "request": "launch",
             "projectPath": "${workspaceFolder}/NightDrive.HQ/NightDrive.HQ.csproj"
         },
+        {
+            "name": ".NET Core Launch (console)",
+            "type": "coreclr",
+            "request": "launch",
+            "program": "${workspaceFolder}/NightDrive.NightDriver/bin/Debug/net10.0/NightDrive.NightDriver.dll",
+            "args": [],
+            "cwd": "${workspaceFolder}/NightDrive.NightDriver",
+            "console": "integratedTerminal",
+            "stopAtEntry": false
+        }
 
     ]
 }

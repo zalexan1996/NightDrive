@@ -8,7 +8,10 @@
 
   <ItemGroup>
     <PackageReference Include="Ardalis.GuardClauses" Version="5.0.0" />
-    <PackageReference Include="MediatR" Version="14.1.0" />
+    <PackageReference Include="Mediator.Net" Version="4.9.0" />
+    <PackageReference Include="Mediator.Net.MicrosoftDependencyInjection" Version="4.9.0" />
+    <PackageReference Include="Microsoft.Extensions.Configuration.Json" Version="10.0.6" />
+    <PackageReference Include="Microsoft.Extensions.DependencyInjection" Version="10.0.6" />
   </ItemGroup>
 
 </Project>
